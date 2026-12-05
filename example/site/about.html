@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About | Example Garden Co.</title>
+<meta name="description" content="Who we are and how we work. This page has a few planted problems for site-predeploy-audit to find.">
+<meta property="og:title" content="About Example Garden Co.">
+<meta property="og:description" content="Who we are and how we work.">
+<!-- PLANTED: the share image is not in the build -->
+<meta property="og:image" content="https://www.example.com/og-about.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+<style>
+	/* PLANTED: a price table that never shrinks below 380px, so narrow phones scroll sideways */
+	.prices { min-width: 380px; border-collapse: collapse; margin: 20px 0; }
+	.prices td, .prices th { border: 1px solid #ddd; padding: 8px 12px; text-align: left; }
+</style>
+</head>
+<body>
+<header>
+	<a class="brand" href="/">Example Garden Co.</a>
+	<nav><a href="/about">About</a><a href="/contact">Contact</a></nav>
+</header>
+<main>
+	<h1>About us</h1>
+	<p>We plan and plant small gardens.</p>
+	<!-- PLANTED: no alt text, and no width/height so the page jumps when it loads -->
+	<img src="/hero.svg">
+	<table class="prices">
+		<tr><th>Service</th><th>From</th><th>Visits</th></tr>
+		<tr><td>Design consultation</td><td>$120</td><td>1</td></tr>
+		<tr><td>Seasonal care plan</td><td>$480</td><td>4</td></tr>
+	</table>
+</main>
+<footer>Demo content.</footer>
+</body>
+</html>

@@ -1,0 +1,5 @@
+node_modules/
+example/out/
+predeploy-audit.json
+*.log
+.DS_Store

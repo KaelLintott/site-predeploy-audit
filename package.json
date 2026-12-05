@@ -1,0 +1,41 @@
+{
+  "name": "site-predeploy-audit",
+  "version": "0.1.0",
+  "description": "Pre-deploy check for websites: page weight, broken resources, basic SEO and accessibility tags, and sideways overflow at phone widths, for every route. CI-friendly exit codes.",
+  "license": "Apache-2.0",
+  "author": "Kael Lintott",
+  "type": "module",
+  "bin": {
+    "site-predeploy-audit": "bin/site-predeploy-audit.mjs"
+  },
+  "exports": {
+    ".": "./lib/audit.mjs",
+    "./serve": "./lib/serve.mjs",
+    "./routes": "./lib/routes.mjs"
+  },
+  "files": [
+    "bin",
+    "lib"
+  ],
+  "scripts": {
+    "example": "node bin/site-predeploy-audit.mjs --serve example/site --sitemap --json example/out/predeploy-audit.json"
+  },
+  "keywords": [
+    "audit",
+    "seo",
+    "accessibility",
+    "a11y",
+    "performance",
+    "page-weight",
+    "overflow",
+    "mobile",
+    "ci",
+    "playwright"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "playwright": "^1.65.2"
+  }
+}
